@@ -3,6 +3,7 @@ This guide will walk you through setting up an ESCO (Escrow-Coin) Masternode on 
 ### Pre-Requisites
 - Ubuntu 16.04 Virtual Private Server (VPS)
 - SSH configuration for accessing server (putty, or terminal apps) 
+- Follow the [VPS Initial Setup Guide](https://github.com/cryppwn/EscrowCoinCore_Linux/wiki/VPS-Initial-Setup)
 
 ### Security Configuration
 **TODO** I will need to circle back to this, I had previously configured my server and will need to do this again from a blank slate.
