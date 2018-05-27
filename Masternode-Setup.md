@@ -1,4 +1,3 @@
-# Masternode Setup
 This guide will walk you through setting up an ESCO (Escrow-Coin) Masternode on an Ubuntu VPS. The goal of this method is to simplify the overall installation while simulatenously allowing multiple MNs to run on the same VPS. 
 
 ### Pre-Requisites
